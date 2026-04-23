@@ -1,73 +1,76 @@
-# React + TypeScript + Vite
+# JLPT Study
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> 日本語能力試験（JLPT）N1〜N5対策のWebアプリケーション
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- JLPT対策クイズ -- 語彙・文法・読解の3セクション対応
+- 語彙学習 -- 570語のレベル別フラッシュカード
+- 文法ガイド -- 139パターンの例文・接続・対比を収録
+- 学習進捗管理 -- localStorageによる解答履歴の記録
+- ダークテーマUI -- 赤系アクセントのダークスキーム
 
-## React Compiler
+## Contents
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Quiz（JLPT対策）
+- 300問（N1〜N5各60問）
+- セクション一覧（問題数）:
+  - Grammar: 103
+  - Vocabulary: 100
+  - Reading: 97
+- レベル別内訳:
+  - N1: 60問
+  - N2: 60問
+  - N3: 60問
+  - N4: 60問
+  - N5: 60問
+- クイズモード: レベル選択、ランダム出題、解説表示
 
-## Expanding the ESLint configuration
+### Vocabulary（語彙学習）
+- 570問
+- レベル別内訳:
+  - N5: 131
+  - N3: 115
+  - N4: 113
+  - N1: 108
+  - N2: 103
+- 各項目に読み方、意味、品詞、ローマ字、用例を収録
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Grammar（文法ガイド）
+- 139パターン
+- レベル別内訳:
+  - N2: 29
+  - N3: 28
+  - N1: 28
+  - N5: 27
+  - N4: 27
+- 各項目に意味、接続形、例文、英訳、対比を収録
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Progress（進捗管理）
+- 解答履歴と正答率の確認
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- React 19 + TypeScript
+- Vite（ビルドツール）
+- Tailwind CSS（スタイリング）
+- localStorage（進捗データ永続化）
+
+## Usage
+
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+ブラウザで `http://localhost:5173` にアクセス。
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Deployment
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
 ```
+
+`dist/` ディレクトリを任意の静的ホスティングサービスにデプロイ。
+
+## License: MIT
