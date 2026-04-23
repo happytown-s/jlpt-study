@@ -1,0 +1,1253 @@
+[
+  {
+    "pattern": "〜です",
+    "meaning": "copula (is/am/are)",
+    "level": "N5",
+    "formation": "Noun + です",
+    "example": "これは本です。",
+    "exampleEn": "This is a book.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ます",
+    "meaning": "polite verb form",
+    "level": "N5",
+    "formation": "V-stem + ます",
+    "example": "毎日勉強します。",
+    "exampleEn": "I study every day.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ません",
+    "meaning": "negative polite form",
+    "level": "N5",
+    "formation": "V-stem + ません",
+    "example": "肉を食べません。",
+    "exampleEn": "I do not eat meat.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ました",
+    "meaning": "past polite form",
+    "level": "N5",
+    "formation": "V-stem + ました",
+    "example": "昨日映画を見ました。",
+    "exampleEn": "I watched a movie yesterday.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ませんでした",
+    "meaning": "past negative polite",
+    "level": "N5",
+    "formation": "V-stem + ませんでした",
+    "example": "先週は雨が降りませんでした。",
+    "exampleEn": "It did not rain last week.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜たいです",
+    "meaning": "want to",
+    "level": "N5",
+    "formation": "V-stem + たいです",
+    "example": "日本に行きたいです。",
+    "exampleEn": "I want to go to Japan.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜が、〜",
+    "meaning": "but / however",
+    "level": "N5",
+    "formation": "Sentence + が + Sentence",
+    "example": "寒いですが、行きます。",
+    "exampleEn": "It is cold, but I will go.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜から",
+    "meaning": "because (reason)",
+    "level": "N5",
+    "formation": "Sentence + から",
+    "example": "暑いから、窓を開けます。",
+    "exampleEn": "Because it is hot, I open the window.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜と",
+    "meaning": "and (listing)",
+    "level": "N5",
+    "formation": "Noun + と + Noun",
+    "example": "パンと牛乳を買いました。",
+    "exampleEn": "I bought bread and milk.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜へ",
+    "meaning": "direction/goal",
+    "level": "N5",
+    "formation": "Noun(place) + へ",
+    "example": "学校へ行きます。",
+    "exampleEn": "I go to school.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜で",
+    "meaning": "by means / at place",
+    "level": "N5",
+    "formation": "Noun + で",
+    "example": "電車で行きます。",
+    "exampleEn": "I go by train.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜に",
+    "meaning": "time / destination",
+    "level": "N5",
+    "formation": "Time/Noun + に",
+    "example": "七時に起きます。",
+    "exampleEn": "I wake up at seven.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜を",
+    "meaning": "direct object",
+    "level": "N5",
+    "formation": "Noun + を",
+    "example": "コーヒーを飲みます。",
+    "exampleEn": "I drink coffee.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜の",
+    "meaning": "possessive / modifier",
+    "level": "N5",
+    "formation": "Noun + の + Noun",
+    "example": "私の本です。",
+    "exampleEn": "It is my book.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜は",
+    "meaning": "topic marker",
+    "level": "N5",
+    "formation": "Noun + は",
+    "example": "私は学生です。",
+    "exampleEn": "I am a student.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜が",
+    "meaning": "subject marker",
+    "level": "N5",
+    "formation": "Noun + が",
+    "example": "猫がいます。",
+    "exampleEn": "There is a cat.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ね",
+    "meaning": "seeking agreement",
+    "level": "N5",
+    "formation": "Sentence + ね",
+    "example": "いい天気ですね。",
+    "exampleEn": "Good weather, is it not?",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜よ",
+    "meaning": "emphatic",
+    "level": "N5",
+    "formation": "Sentence + よ",
+    "example": "明日は休みですよ。",
+    "exampleEn": "Tomorrow is a day off, you know.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜か",
+    "meaning": "question",
+    "level": "N5",
+    "formation": "Sentence + か",
+    "example": "何時に来ますか。",
+    "exampleEn": "What time will you come?",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ませんか",
+    "meaning": "negative question (invitation)",
+    "level": "N5",
+    "formation": "V-stem + ませんか",
+    "example": "一緒に行きませんか。",
+    "exampleEn": "Will you not go together?",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ましょう",
+    "meaning": "volitional (let us)",
+    "level": "N5",
+    "formation": "V-stem + ましょう",
+    "example": "休みましょう。",
+    "exampleEn": "Let us rest.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ください",
+    "meaning": "please (request)",
+    "level": "N5",
+    "formation": "V-te + ください",
+    "example": "ここに座ってください。",
+    "exampleEn": "Please sit here.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜くて",
+    "meaning": "i-adj conjunction",
+    "level": "N5",
+    "formation": "i-adj(くて) + Adj",
+    "example": "この部屋は広くて明るいです。",
+    "exampleEn": "This room is spacious and bright.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜で",
+    "meaning": "na-adj conjunction",
+    "level": "N5",
+    "formation": "na-adj(で) + Adj",
+    "example": "静かで綺麗な町です。",
+    "exampleEn": "It is a quiet and beautiful town.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜すぎます",
+    "meaning": "too much",
+    "level": "N5",
+    "formation": "V-stem + すぎます",
+    "example": "この料理は辛すぎます。",
+    "exampleEn": "This dish is too spicy.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ながら",
+    "meaning": "while doing",
+    "level": "N5",
+    "formation": "V-masu stem + ながら",
+    "example": "音楽を聞きながら勉強します。",
+    "exampleEn": "I study while listening to music.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ています",
+    "meaning": "ongoing/state",
+    "level": "N5",
+    "formation": "V-te + います",
+    "example": "雨が降っています。",
+    "exampleEn": "It is raining.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ば",
+    "meaning": "conditional (if)",
+    "level": "N4",
+    "formation": "V-ba form + ば",
+    "example": "安ければ買います。",
+    "exampleEn": "If it is cheap, I will buy it.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜たら",
+    "meaning": "conditional (if/when)",
+    "level": "N4",
+    "formation": "V-ta form + ら",
+    "example": "雨が降ったら家にいます。",
+    "exampleEn": "If it rains, I will stay home.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜なら",
+    "meaning": "conditional (topic if)",
+    "level": "N4",
+    "formation": "Noun/V + なら",
+    "example": "日本に行くなら、これを買ってください。",
+    "exampleEn": "If you go to Japan, please buy this.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ても",
+    "meaning": "even if",
+    "level": "N4",
+    "formation": "V-te + も",
+    "example": "高くても買います。",
+    "exampleEn": "Even if it is expensive, I will buy it.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜てから",
+    "meaning": "after doing",
+    "level": "N4",
+    "formation": "V-te + から",
+    "example": "ご飯を食べてから出かけます。",
+    "exampleEn": "I go out after eating.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜前に",
+    "meaning": "before doing",
+    "level": "N4",
+    "formation": "V-dict + 前に",
+    "example": "寝る前に勉強します。",
+    "exampleEn": "I study before sleeping.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜た後で",
+    "meaning": "after doing",
+    "level": "N4",
+    "formation": "V-ta + 後で",
+    "example": "仕事の後に飲みに行きます。",
+    "exampleEn": "I go drinking after work.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ながら",
+    "meaning": "while",
+    "level": "N4",
+    "formation": "V-masu + ながら",
+    "example": "テレビを見ながら食事します。",
+    "exampleEn": "I eat while watching TV.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜たい",
+    "meaning": "want to",
+    "level": "N4",
+    "formation": "V-masu + たい",
+    "example": "旅行に行きたいです。",
+    "exampleEn": "I want to travel.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ことがある",
+    "meaning": "sometimes do / have experienced",
+    "level": "N4",
+    "formation": "V-dict + ことがある",
+    "example": "富士山に登ったことがあります。",
+    "exampleEn": "I have climbed Mt. Fuji.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜なくてもいい",
+    "meaning": "do not have to",
+    "level": "N4",
+    "formation": "V-nai + なくてもいい",
+    "example": "明日は来なくてもいいです。",
+    "exampleEn": "You do not have to come tomorrow.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ほうがいい",
+    "meaning": "should / had better",
+    "level": "N4",
+    "formation": "V-ta/V-nai + ほうがいい",
+    "example": "早く寝たほうがいいです。",
+    "exampleEn": "You should go to bed early.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ようにする",
+    "meaning": "make sure to",
+    "level": "N4",
+    "formation": "V-dict + ようにする",
+    "example": "毎日運動するようにしています。",
+    "exampleEn": "I make sure to exercise every day.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ようになる",
+    "meaning": "come to be able to",
+    "level": "N4",
+    "formation": "V-dict + ようになる",
+    "example": "日本語が話せるようになりました。",
+    "exampleEn": "I have become able to speak Japanese.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜てもらう",
+    "meaning": "get someone to do",
+    "level": "N4",
+    "formation": "V-te + てもらう",
+    "example": "友達に日本語を教えてもらいました。",
+    "exampleEn": "I got my friend to teach me Japanese.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜てあげる",
+    "meaning": "do for someone",
+    "level": "N4",
+    "formation": "V-te + てあげる",
+    "example": "妹に本を読んであげました。",
+    "exampleEn": "I read a book for my sister.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜てくれる",
+    "meaning": "someone does for me",
+    "level": "N4",
+    "formation": "V-te + てくれる",
+    "example": "先生が説明してくれました。",
+    "exampleEn": "The teacher explained it for me.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜てほしい",
+    "meaning": "want someone to do",
+    "level": "N4",
+    "formation": "V-te + ほしい",
+    "example": "手伝ってほしいです。",
+    "exampleEn": "I want you to help me.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜そうだ (hearsay)",
+    "meaning": "I heard that",
+    "level": "N4",
+    "formation": "Sentence + そうだ",
+    "example": "天気予報によると明日は雨だそうです。",
+    "exampleEn": "I heard it will rain tomorrow.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜そうだ (appearance)",
+    "meaning": "looks like",
+    "level": "N4",
+    "formation": "V-masu/Adj + そうだ",
+    "example": "このケーキは美味しそうです。",
+    "exampleEn": "This cake looks delicious.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜かもしれない",
+    "meaning": "might / perhaps",
+    "level": "N4",
+    "formation": "Sentence + かもしれない",
+    "example": "明日は雪が降るかもしれません。",
+    "exampleEn": "It might snow tomorrow.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜はずだ",
+    "meaning": "should be / expected",
+    "level": "N4",
+    "formation": "Sentence + はずだ",
+    "example": "彼はもう着いたはずです。",
+    "exampleEn": "He should have arrived already.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜なさい",
+    "meaning": "do (directive)",
+    "level": "N4",
+    "formation": "V-stem + なさい",
+    "example": "早く寝なさい。",
+    "exampleEn": "Go to bed early (said by parent).",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜かける",
+    "meaning": "begin to / attempt",
+    "level": "N4",
+    "formation": "V-stem + かける",
+    "example": "本を読みかけました。",
+    "exampleEn": "I started reading a book.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜おかげで",
+    "meaning": "thanks to",
+    "level": "N4",
+    "formation": "Sentence + おかげで",
+    "example": "先生のおかげで合格できました。",
+    "exampleEn": "Thanks to my teacher, I passed.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜せいで",
+    "meaning": "because of (negative)",
+    "level": "N4",
+    "formation": "Sentence + せいで",
+    "example": "雨のせいで試合が中止しました。",
+    "exampleEn": "Because of the rain, the match was cancelled.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜つもりだ",
+    "meaning": "intend to",
+    "level": "N4",
+    "formation": "V-dict + つもりだ",
+    "example": "来年留学するつもりです。",
+    "exampleEn": "I intend to study abroad next year.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜にもかかわらず",
+    "meaning": "despite / in spite of",
+    "level": "N3",
+    "formation": "V-る/た + にもかかわらず",
+    "example": "雨にもかかわらず、試合を行った。",
+    "exampleEn": "Despite the rain, we held the match.",
+    "contrast": "〜おかげで (thanks to - positive)"
+  },
+  {
+    "pattern": "〜において",
+    "meaning": "at / in / on (formal)",
+    "level": "N3",
+    "formation": "Noun + において",
+    "example": "会議において発表した。",
+    "exampleEn": "I presented at the conference.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜につれて",
+    "meaning": "as / along with",
+    "level": "N3",
+    "formation": "V-dict + につれて",
+    "example": "暗くなるにつれて、星が見えてきた。",
+    "exampleEn": "As it got dark, stars became visible.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜に伴って",
+    "meaning": "along with / as",
+    "level": "N3",
+    "formation": "Noun/V-る + に伴って",
+    "example": "経済成長に伴って生活が豊かになった。",
+    "exampleEn": "Life became richer along with economic growth.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜に対して",
+    "meaning": "toward / in response to",
+    "level": "N3",
+    "formation": "Noun + に対して",
+    "example": "質問に対して答える。",
+    "exampleEn": "Answer the question.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜にとって",
+    "meaning": "for / from the perspective of",
+    "level": "N3",
+    "formation": "Noun + にとって",
+    "example": "私にとって日本語は難しい。",
+    "exampleEn": "Japanese is difficult for me.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜を通じて",
+    "meaning": "throughout / via",
+    "level": "N3",
+    "formation": "Noun + を通じて",
+    "example": "インターネットを通じて学ぶ。",
+    "exampleEn": "Learn through the internet.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜を通して",
+    "meaning": "through / by means of",
+    "level": "N3",
+    "formation": "Noun + を通して",
+    "example": "友人を通して知った。",
+    "exampleEn": "I learned of it through a friend.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜に基づいて",
+    "meaning": "based on",
+    "level": "N3",
+    "formation": "Noun + に基づいて",
+    "example": "経験に基づいて判断する。",
+    "exampleEn": "Judge based on experience.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜に応じて",
+    "meaning": "in accordance with",
+    "level": "N3",
+    "formation": "Noun + に応じて",
+    "example": "能力に応じてクラスを分ける。",
+    "exampleEn": "Divide classes according to ability.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜反面",
+    "meaning": "on the other hand",
+    "level": "N3",
+    "formation": "Sentence + 反面",
+    "example": "この仕事は面白い反面、大変だ。",
+    "exampleEn": "This job is interesting, but on the other hand, hard.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜代わりに",
+    "meaning": "instead of",
+    "level": "N3",
+    "formation": "V-る/Noun + 代わりに",
+    "example": "私の代わりに行ってくれますか。",
+    "exampleEn": "Will you go instead of me?",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜たびに",
+    "meaning": "every time",
+    "level": "N3",
+    "formation": "V-dict/Noun + の + たびに",
+    "example": "写真を見るたびに懐かしくなる。",
+    "exampleEn": "Every time I see the photo, I feel nostalgic.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜たとえ〜ても",
+    "meaning": "even if",
+    "level": "N3",
+    "formation": "たとえ + Sentence + ても",
+    "example": "たとえ雨が降っても行く。",
+    "exampleEn": "Even if it rains, I will go.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜からといって",
+    "meaning": "just because",
+    "level": "N3",
+    "formation": "Sentence + からといって",
+    "example": "お金があるからといって幸せではない。",
+    "exampleEn": "Just because you have money does not mean you are happy.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜どころか",
+    "meaning": "far from / let alone",
+    "level": "N3",
+    "formation": "Sentence + どころか",
+    "example": "独学どころか、文字も読めなかった。",
+    "exampleEn": "Far from self-study, I could not even read.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜に違いない",
+    "meaning": "must be / no doubt",
+    "level": "N3",
+    "formation": "Sentence + に違いない",
+    "example": "彼はきっと成功するに違いない。",
+    "exampleEn": "He will surely succeed, no doubt.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜わけがない",
+    "meaning": "cannot be / impossible",
+    "level": "N3",
+    "formation": "Sentence + わけがない",
+    "example": "彼が嘘をつくわけがない。",
+    "exampleEn": "There is no way he would lie.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜わけではない",
+    "meaning": "not necessarily",
+    "level": "N3",
+    "formation": "Sentence + わけではない",
+    "example": "反対するわけではない。",
+    "exampleEn": "It is not that I am opposed.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜うちに",
+    "meaning": "while / before",
+    "level": "N3",
+    "formation": "V-る/ている + うちに",
+    "example": "暗いうちに帰りましょう。",
+    "exampleEn": "Let us go home while it is dark.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜おそれがある",
+    "meaning": "there is a risk",
+    "level": "N3",
+    "formation": "Noun/V-る + おそれがある",
+    "example": "地震のおそれがある。",
+    "exampleEn": "There is a risk of earthquake.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜かねない",
+    "meaning": "might (negative outcome)",
+    "level": "N3",
+    "formation": "V-masu + かねない",
+    "example": "台風で被害が出るおそれがある。",
+    "exampleEn": "There is a fear of damage from the typhoon.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜きる",
+    "meaning": "completely do",
+    "level": "N3",
+    "formation": "V-masu + きる",
+    "example": "読みきれない本だ。",
+    "exampleEn": "It is a book I cannot finish reading.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜かけだ",
+    "meaning": "in the middle of",
+    "level": "N3",
+    "formation": "V-masu + かけだ",
+    "example": "言いかけた言葉を飲み込んだ。",
+    "exampleEn": "I swallowed the words I was about to say.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜抜く",
+    "meaning": "do to completion",
+    "level": "N3",
+    "formation": "V-masu + 抜く",
+    "example": "最後までやり抜いた。",
+    "exampleEn": "I did it to the very end.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜あがる",
+    "meaning": "finish / complete",
+    "level": "N3",
+    "formation": "V-masu + あがる",
+    "example": "新しい家が建ち上がった。",
+    "exampleEn": "The new house was completed.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜込む",
+    "meaning": "do thoroughly / into",
+    "level": "N3",
+    "formation": "V-masu + 込む",
+    "example": "考え込んでしまった。",
+    "exampleEn": "I got lost in thought.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜出す",
+    "meaning": "start doing",
+    "level": "N3",
+    "formation": "V-masu + 出す",
+    "example": "雨が降り出した。",
+    "exampleEn": "It started to rain.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ざるを得ない",
+    "meaning": "have no choice but to",
+    "level": "N2",
+    "formation": "V-ない + ざるを得ない",
+    "example": "不景気で会社を辞めざるを得なかった。",
+    "exampleEn": "I had no choice but to quit due to the recession.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜次第で",
+    "meaning": "depending on",
+    "level": "N2",
+    "formation": "Noun + 次第で",
+    "example": "天候次第で中止する。",
+    "exampleEn": "Cancel depending on the weather.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜次第だ",
+    "meaning": "as soon as",
+    "level": "N2",
+    "formation": "V-masu + 次第だ",
+    "example": "到着次第連絡する。",
+    "exampleEn": "I will contact you as soon as I arrive.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜に過ぎない",
+    "meaning": "no more than / merely",
+    "level": "N2",
+    "formation": "Noun + に過ぎない",
+    "example": "これは一つの例に過ぎない。",
+    "exampleEn": "This is merely one example.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜に限らず",
+    "meaning": "not limited to",
+    "level": "N2",
+    "formation": "Noun + に限らず",
+    "example": "日本に限らず世界中で起きている。",
+    "exampleEn": "It is happening not just in Japan but worldwide.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜を限りに",
+    "meaning": "starting from / as of",
+    "level": "N2",
+    "formation": "Noun + を限りに",
+    "example": "今日を限りにタバコをやめる。",
+    "exampleEn": "Starting today, I will quit smoking.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜かねる",
+    "meaning": "cannot / reluctant to",
+    "level": "N2",
+    "formation": "V-masu + かねる",
+    "example": "その提案はお引き受けしかねます。",
+    "exampleEn": "I am afraid I cannot accept that proposal.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜がちだ",
+    "meaning": "tendency to",
+    "level": "N2",
+    "formation": "V-る/Noun + がちだ",
+    "example": "冬は風邪を引きがちだ。",
+    "exampleEn": "I tend to catch colds in winter.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜気味だ",
+    "meaning": "somewhat / slightly",
+    "level": "N2",
+    "formation": "Noun/V-masu + 気味だ",
+    "example": "最近少し疲れ気味だ。",
+    "exampleEn": "I am somewhat tired lately.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜つつある",
+    "meaning": "in the process of",
+    "level": "N2",
+    "formation": "V-masu + つつある",
+    "example": "環境は改善されつつある。",
+    "exampleEn": "The environment is in the process of improving.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜つつ",
+    "meaning": "while / although",
+    "level": "N2",
+    "formation": "V-masu + つつ",
+    "example": "悪いと知りつつもやってしまった。",
+    "exampleEn": "I did it even though I knew it was wrong.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ものの",
+    "meaning": "although / but",
+    "level": "N2",
+    "formation": "Sentence + ものの",
+    "example": "高いものの、品質は良い。",
+    "exampleEn": "Although expensive, the quality is good.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ことから",
+    "meaning": "because of the fact",
+    "level": "N2",
+    "formation": "Sentence + ことから",
+    "example": "彼が帰っていないことから、まだ仕事だろう。",
+    "exampleEn": "Since he has not come home, he must still be at work.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ならでは",
+    "meaning": "only with / unique to",
+    "level": "N2",
+    "formation": "Noun + ならでは",
+    "example": "この味はこの店ならではだ。",
+    "exampleEn": "This flavor is unique to this restaurant.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜を通じて / を通して",
+    "meaning": "throughout / via",
+    "level": "N2",
+    "formation": "Noun + を通じて",
+    "example": "彼女は一生を通じて教育に尽くした。",
+    "exampleEn": "She devoted her life to education.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜たところ",
+    "meaning": "just did / when I did",
+    "level": "N2",
+    "formation": "V-ta + ところ",
+    "example": "先生に聞いたところ、試験は来週だ。",
+    "exampleEn": "When I asked the teacher, the exam is next week.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜たびに",
+    "meaning": "every time",
+    "level": "N2",
+    "formation": "V-dict + たびに",
+    "example": "この写真を見るたびに泣いてしまう。",
+    "exampleEn": "Every time I see this photo, I end up crying.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜つつも",
+    "meaning": "while / even as",
+    "level": "N2",
+    "formation": "V-masu + つつも",
+    "example": "いやだと思いつつも仕事に行った。",
+    "exampleEn": "Even while thinking I did not want to, I went to work.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ばかりに",
+    "meaning": "just because of",
+    "level": "N2",
+    "formation": "V-ta + ばかりに",
+    "example": "うっかりしたばかりに大怪我をした。",
+    "exampleEn": "Just because I was careless, I got badly hurt.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ものだ",
+    "meaning": "things are / it is natural",
+    "level": "N2",
+    "formation": "V-dict + ものだ",
+    "example": "年を取ると体力が衰えるものだ。",
+    "exampleEn": "Naturally, physical strength declines with age.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜というものだ",
+    "meaning": "it means that",
+    "level": "N2",
+    "formation": "Sentence + というものだ",
+    "example": "努力なしに成功するというものはない。",
+    "exampleEn": "There is no such thing as success without effort.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ないものでもない",
+    "meaning": "not entirely impossible",
+    "level": "N2",
+    "formation": "V-ない + ないものでもない",
+    "example": "やらないものでもないが、条件がある。",
+    "exampleEn": "I would not say I will not do it, but there are conditions.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ようがない",
+    "meaning": "no way to",
+    "level": "N2",
+    "formation": "V-masu + ようがない",
+    "example": "もうどうしようもない。",
+    "exampleEn": "There is nothing that can be done now.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜に越したことはない",
+    "meaning": "nothing better than",
+    "level": "N2",
+    "formation": "V-dict + に越したことはない",
+    "example": "健康に越したことはない。",
+    "exampleEn": "There is nothing better than health.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜てやまない",
+    "meaning": "cannot stop doing",
+    "level": "N2",
+    "formation": "V-te + やまない",
+    "example": "彼はいつも文句を言ってやまない。",
+    "exampleEn": "He never stops complaining.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ずにはいられない",
+    "meaning": "cannot help but",
+    "level": "N2",
+    "formation": "V-ない + ずにはいられない",
+    "example": "この映画を見て涙を流さずにはいられなかった。",
+    "exampleEn": "I could not help crying watching this movie.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ないではいられない",
+    "meaning": "cannot help but",
+    "level": "N2",
+    "formation": "V-ない + ないではいられない",
+    "example": "笑わずにはいられない。",
+    "exampleEn": "I cannot help laughing.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜かのようだ",
+    "meaning": "as if",
+    "level": "N2",
+    "formation": "Sentence + かのようだ",
+    "example": "まるで夢を見ているかのようだ。",
+    "exampleEn": "It is as if I am dreaming.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜を皮切りに",
+    "meaning": "starting with",
+    "level": "N2",
+    "formation": "Noun + を皮切りに",
+    "example": "東京を皮切りに全国を回る。",
+    "exampleEn": "Starting with Tokyo, I will tour the whole country.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜が最後",
+    "meaning": "once... then",
+    "level": "N1",
+    "formation": "V-た + が最後",
+    "example": "嘘をついたが最後、信用を失う。",
+    "exampleEn": "Once you lie, you lose trust.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜と思いきや",
+    "meaning": "contrary to expectation",
+    "level": "N1",
+    "formation": "Sentence + と思いきや",
+    "example": "もう終わったと思いきや、まだ始まっていなかった。",
+    "exampleEn": "I thought it was over, but it had not even started.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜とばかりに",
+    "meaning": "as if about to / as if saying",
+    "level": "N1",
+    "formation": "V-る/た + とばかりに",
+    "example": "彼は待っていたとばかりに走り出した。",
+    "exampleEn": "He ran out as if he had been waiting.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜なくして",
+    "meaning": "without",
+    "level": "N1",
+    "formation": "Noun + なくして",
+    "example": "努力なくして成功はない。",
+    "exampleEn": "There is no success without effort.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜だに",
+    "meaning": "even / let alone",
+    "level": "N1",
+    "formation": "Noun/V-dict + だに",
+    "example": "想像するだに恐ろしい。",
+    "exampleEn": "It is terrifying even to imagine.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜をよそに",
+    "meaning": "ignoring / disregarding",
+    "level": "N1",
+    "formation": "Noun + をよそに",
+    "example": "親の心配をよそに遊んでばかりいる。",
+    "exampleEn": "He plays around ignoring his parents worry.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜もさることながら",
+    "meaning": "not only... but also",
+    "level": "N1",
+    "formation": "Noun + もさることながら",
+    "example": "彼女は才能もさることながら努力家だ。",
+    "exampleEn": "She is not only talented but also hardworking.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜いかんで",
+    "meaning": "depending on",
+    "level": "N1",
+    "formation": "Noun + いかんで",
+    "example": "採否は面接の結果いかんで決まる。",
+    "exampleEn": "Whether to hire depends on the interview results.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜いかんにかかわらず",
+    "meaning": "regardless of",
+    "level": "N1",
+    "formation": "Noun + いかんにかかわらず",
+    "example": "理由のいかんにかかわらず処罰する。",
+    "exampleEn": "Punish regardless of the reason.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜べく",
+    "meaning": "in order to / should",
+    "level": "N1",
+    "formation": "V-dict + べく",
+    "example": "問題を解決すべく努力した。",
+    "exampleEn": "I made efforts to solve the problem.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜まじき",
+    "meaning": "should not (for professionals)",
+    "level": "N1",
+    "formation": "V-る + まじき",
+    "example": "医者が患者を見捨てるなどあるまじきことだ。",
+    "exampleEn": "It is unforgivable for a doctor to abandon a patient.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜じみる",
+    "meaning": "showing signs of",
+    "level": "N1",
+    "formation": "Noun + じみる",
+    "example": "最近少し老いじみてきた。",
+    "exampleEn": "I am showing some signs of aging lately.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜んがため",
+    "meaning": "for the purpose of / in order to",
+    "level": "N1",
+    "formation": "V-ない + んがため",
+    "example": "生きんがために必死に走った。",
+    "exampleEn": "I ran desperately in order to survive.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ともなく / ともなしに",
+    "meaning": "without intending to",
+    "level": "N1",
+    "formation": "V-る + ともなく",
+    "example": "見るともなく空を見ていた。",
+    "exampleEn": "I was looking at the sky without particularly watching.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜を禁じ得ない",
+    "meaning": "cannot help but feel",
+    "level": "N1",
+    "formation": "Noun + を禁じ得ない",
+    "example": "彼の努力には感動を禁じ得ない。",
+    "exampleEn": "I cannot help but be moved by his efforts.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜こととて",
+    "meaning": "because / since",
+    "level": "N1",
+    "formation": "Noun + こととて",
+    "example": "新人のこととて失敗も多いだろう。",
+    "exampleEn": "Since he is new, he probably makes many mistakes.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ないまでも",
+    "meaning": "even if not",
+    "level": "N1",
+    "formation": "V-ない + ないまでも",
+    "example": "完全に理解していなくとも、概要は知っておくべきだ。",
+    "exampleEn": "Even if you do not fully understand, you should know the overview.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ゆえに",
+    "meaning": "because of",
+    "level": "N1",
+    "formation": "Noun/V-dict + ゆえに",
+    "example": "貧しさゆえに教育を受けられなかった。",
+    "exampleEn": "Because of poverty, I could not receive an education.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜すら",
+    "meaning": "even",
+    "level": "N1",
+    "formation": "Noun + すら",
+    "example": "名前すら覚えていない。",
+    "exampleEn": "I cannot even remember the name.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜顧みる",
+    "meaning": "to look back / reflect",
+    "level": "N1",
+    "formation": "V + 顧みる",
+    "example": "過去を顧みて教訓を得る。",
+    "exampleEn": "Look back at the past and learn a lesson.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜たりとも",
+    "meaning": "not even (one)",
+    "level": "N1",
+    "formation": "Number + たりとも",
+    "example": "一分たりとも無駄にできない。",
+    "exampleEn": "I cannot waste even one minute.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜たるもの",
+    "meaning": "as one who is",
+    "level": "N1",
+    "formation": "Noun + たるもの",
+    "example": "教師たるもの、公平でなければならない。",
+    "exampleEn": "As a teacher, one must be fair.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜とあって",
+    "meaning": "because / and since",
+    "level": "N1",
+    "formation": "Sentence + とあって",
+    "example": "夏休みとあって、海はたくさんの人で賑わっている。",
+    "exampleEn": "Since it is summer vacation, the beach is crowded.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜なくして",
+    "meaning": "without / if not for",
+    "level": "N1",
+    "formation": "Noun + なくして",
+    "example": "水なくしては生物は生きられない。",
+    "exampleEn": "Without water, living things cannot survive.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ごとき / ごとく",
+    "meaning": "like / as if",
+    "level": "N1",
+    "formation": "Noun + ごとき",
+    "example": "それは夢のごとき出来事だった。",
+    "exampleEn": "That was an event like a dream.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜ならいざ",
+    "meaning": "if it were... but",
+    "level": "N1",
+    "formation": "Noun + ならいざ",
+    "example": "親ならいざ、他人の世話までする気はない。",
+    "exampleEn": "If it were my parents, fine, but I have no intention of looking after strangers.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜を限りに",
+    "meaning": "as of / starting from",
+    "level": "N1",
+    "formation": "Noun + を限りに",
+    "example": "今日を限りに酒をやめる。",
+    "exampleEn": "Starting today, I will quit drinking.",
+    "contrast": ""
+  },
+  {
+    "pattern": "〜だの〜だの",
+    "meaning": "things like",
+    "level": "N1",
+    "formation": "Noun + だの + Noun + だの",
+    "example": "掃除だの洗濯だので忙しい。",
+    "exampleEn": "I am busy with things like cleaning and laundry.",
+    "contrast": ""
+  }
+]
